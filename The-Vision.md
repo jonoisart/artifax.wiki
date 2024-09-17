@@ -1,0 +1,4 @@
+1. The ultimate Goal of this app is to be an interactive art Tool. I want to create a physical robot that can create a drawing or painting, algorithmically. The user will sign up for an account, learn how to use the interface, and through a set of interactive parameters (knobs, sliders, numerical inputs) they will be able to interact with the robot in real time, with a live video feed. 
+2. There may also be other data inputs that can create randomness and noise that will make for a more interesting artistic output. 
+3. Eventually, there will be a storefront where the user can purchase the physical artwork.
+4. There are many opportunities for public interaction, whether in an educational setting, or in art galleries and museums.  
